@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma premiere page HTML</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="GIREF.ico"/>
+    <style>
+        .Bouton{
+            background-color: green;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            display: inline;
+        }
+        #Bouton-1{
+            background-color: red;
+        }
+        #Bouton-2{
+            font-weight: bold;
+        }
+    </style>
+    <script>
+        alert("Bienvenue dans mon site");
+    </script>
+
+</head>
+<body>
+    <header>
+        <h1>Comment Coder</h1>
+        <nav>
+            <ul>
+                <li><a href= "a.html">La balise d'ancrage a</a></li>
+                <li><a href= "div.html">La balise d'ancrage div</a></li>
+                <li><a href= "headings.html">La balise d'ancrage heading</a></li>
+                <li><a href= "img.html">La balise d'ancrage d'image</a></li>
+                <li><a href= "listes.html">La balise d'ancrage de listes</a></li>
+                <li><a href= "p.html">La balise d'ancrage de paragraphe</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+        <h2>Article de blog</h2>
+        <article>
+            <h3>Mon super article</h3>
+            <p>C'est donc en HTML que vous écrirez ce qui doit être affiché sur la page : du texte,
+                des liens, des images… En “français”, cela consiste à dire par exemple : “Ceci est 
+                mon titre”, “Ceci est mon menu”, “Voici une image à afficher”, etc ...
+            </p>
+            <p>
+                <strong
+                >L'introduction de mon article de blog résumée en un paragraphe.</strong
+                >
+            </p>
+        </article>
+        </section>
+        <section> 
+        <h2>Tableaux</h2>
+        <table        border="1">
+            <thead>
+                <tr>
+                    <th>Prenom</th>
+                    <th>Nom</th>
+                    <th>Age</th>
+                    <th>Moyenne</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Alice</td>
+                    <td>Cordier</td>
+                    <td>24</td>
+                    <td>16/20</td>
+                </tr>
+                <tr>
+                    <td>Ndiogou</td>
+                    <td>Fall</td>
+                    <td>29</td>
+                    <td>14/20</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>26.5</td>
+                    <td>15/20</td>
+                </tr>
+            </tfoot>
+        </table>
+        </section>
+        <section>
+            <h2>Input texte</h2>
+            <input type="text"/>
+            <br />
+            <br />
+            <textarea  
+                rows="5" 
+                cols="50" 
+                laceholder="Mon super textarea">
+           </textarea>
+        </section>
+        <section>
+            <h2>Autres</h2>
+            <code> cout <<"Bonjour"; </code>
+        </section>
+        <section>
+            <h2>Boutons</h2>
+            <div class="Bouton" id="Bouton-1">Bouton 1</div>
+            <div class="Bouton" id="Bouton-2">Bouton 2</div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <h2>Réseaux sociaux</h2>
+            <ol>
+                <li><a href="https://www.youtube.com/@ndiogoufall7869">Youtube</a></li>
+                <li><a href="https://www.youtube.com/@ndiogoufall7869">GitHub</a></li>
+            </ol>
+        </div>
+          <span>Comment Coder 2024</span>
+      
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
+
