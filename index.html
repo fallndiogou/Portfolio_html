@@ -1,129 +1,261 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ma premiere page HTML</title>
+    <title>Mon portfolio</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="GIREF.ico"/>
-    <style>
-        .Bouton{
-            background-color: green;
-            color: white;
-            padding: 10px;
-            border-radius: 5px;
-            display: inline;
-        }
-        #Bouton-1{
-            background-color: red;
-        }
-        #Bouton-2{
-            font-weight: bold;
-        }
-    </style>
+    <link rel="icon" href="GIREF.ico" />
     <script>
         alert("Bienvenue dans mon site");
     </script>
 
 </head>
+
 <body>
     <header>
-        <h1>Comment Coder</h1>
+        <h1>Ndiogou Fall : Enseignant-chercheur en Mathématiques Appliquées à UAM et développeur à
+            Beyond Software.
+        </h1>
+        <img id="phm" src="moi.png" width="550" alt="Photo de Ndiogou Fall" title="Ndiogou Fall" />
+
         <nav>
-            <ul>
-                <li><a href= "a.html">La balise d'ancrage a</a></li>
-                <li><a href= "div.html">La balise d'ancrage div</a></li>
-                <li><a href= "headings.html">La balise d'ancrage heading</a></li>
-                <li><a href= "img.html">La balise d'ancrage d'image</a></li>
-                <li><a href= "listes.html">La balise d'ancrage de listes</a></li>
-                <li><a href= "p.html">La balise d'ancrage de paragraphe</a></li>
-            </ul>
+            <ol>
+                <li><a href="#index">Accueil</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#experiences">Expériences</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ol>
         </nav>
     </header>
     <main>
-        <section>
-        <h2>Article de blog</h2>
-        <article>
-            <h3>Mon super article</h3>
-            <p>C'est donc en HTML que vous écrirez ce qui doit être affiché sur la page : du texte,
-                des liens, des images… En “français”, cela consiste à dire par exemple : “Ceci est 
-                mon titre”, “Ceci est mon menu”, “Voici une image à afficher”, etc ...
-            </p>
+        <section id="index">
+            <h2>1. Accueil</h2>
+            <h3>Bienvenue sur mon portfolio</h3>
             <p>
-                <strong
-                >L'introduction de mon article de blog résumée en un paragraphe.</strong
-                >
+                <strong> Ndiogou Fall
+                    <br />
+                    <br />
+                    Mathématicien | Développeur en intelligence artificielle | Passionné par les technologies
+                    numériques.
+                </strong>
             </p>
-        </article>
-        </section>
-        <section> 
-        <h2>Tableaux</h2>
-        <table        border="1">
-            <thead>
-                <tr>
-                    <th>Prenom</th>
-                    <th>Nom</th>
-                    <th>Age</th>
-                    <th>Moyenne</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Alice</td>
-                    <td>Cordier</td>
-                    <td>24</td>
-                    <td>16/20</td>
-                </tr>
-                <tr>
-                    <td>Ndiogou</td>
-                    <td>Fall</td>
-                    <td>29</td>
-                    <td>14/20</td>
-                </tr>
-            </tbody>
-            <tfoot>
-                <tr>
-                    <td>2</td>
-                    <td>2</td>
-                    <td>26.5</td>
-                    <td>15/20</td>
-                </tr>
-            </tfoot>
-        </table>
-        </section>
-        <section>
-            <h2>Input texte</h2>
-            <input type="text"/>
-            <br />
-            <br />
-            <textarea  
-                rows="5" 
-                cols="50" 
-                laceholder="Mon super textarea">
-           </textarea>
-        </section>
-        <section>
-            <h2>Autres</h2>
-            <code> cout <<"Bonjour"; </code>
-        </section>
-        <section>
-            <h2>Boutons</h2>
-            <div class="Bouton" id="Bouton-1">Bouton 1</div>
-            <div class="Bouton" id="Bouton-2">Bouton 2</div>
-        </section>
-    </main>
-    <footer>
-        <div>
-            <h2>Réseaux sociaux</h2>
-            <ol>
-                <li><a href="https://www.youtube.com/@ndiogoufall7869">Youtube</a></li>
-                <li><a href="https://www.youtube.com/@ndiogoufall7869">GitHub</a></li>
-            </ol>
-        </div>
-          <span>Comment Coder 2024</span>
-      
-    </footer>
-    <script src="main.js"></script>
-</body>
-</html>
+            <p>Je m'intéresse particulièrement aux mathématiques appliquées, à l'analyse numérique,
+                à l'intelligence artificielle et au développement de solutions informatiques.</p>
+            <p>À travers ce portfolio, je vous invite à découvrir mon parcours académique, mes compétences
+                techniques, mes expériences professionnelles ainsi que les différents projets auxquels
+                j'ai contribué.</p>
+            <p>Mon objectif : mettre les mathématiques, l'informatique et les nouvelles technologies au
+                service de la résolution de problèmes concrets.</p>
 
+
+        </section>
+
+
+
+
+        <section id="competences">
+            <h2>2. Mes Compétences</h2>
+
+            <div id="container">
+                <div class="comp" id="mathap">
+                    <h3 class="comph"><strong> Mathématiques appliquées</strong></h3>
+                    <ul>
+                        <li>Analyse mathématique et numérique.</li>
+                        <li>Modélisation mathématique.</li>
+                        <li>Méthodes numériques pour les équations aux dérivées partielles.</li>
+                        <li>Méthode des éléments finis (MEF).</li>
+                        <li>Méthodes de résolution de problèmes scientifiques.</li>
+                    </ul>
+                </div>
+                <div class="comp" id="iaml">
+                    <h3 class="comph"><strong>Intelligence artificielle et Machine Learning</strong></h3>
+                    <ul>
+                        <li>Apprentissage automatique (Machine Learning).</li>
+                        <li>Apprentissage supervisé et non supervisé.</li>
+                        <li>Préparation et analyse exploratoire des données.</li>
+                        <li>Évaluation et optimisation des modèles prédictifs.</li>
+                        <li>Python/Scikit-learn.</li>
+                    </ul>
+                </div>
+                <div class="comp" id="iaml">
+                    <h3 class="comph"><strong>Développement informatique</strong></h3>
+                    <ul>
+                        <li>C/C++.</li>
+                        <li>Python.</li>
+                        <li>HTML5 et CSS3.</li>
+                        <li>JavaScript.</li>
+                        <li>Angular.</li>
+                        <li>Bases de données SQL et NoSQL.</li>
+                        <li>Note.js</li>
+                        <li>Développement Front-end et Back-end.</li>
+                        <li>Git et GitHub.</li>
+                    </ul>
+                </div>
+
+                <div class="comp" id="iaml">
+                    <h3 class="comph"><strong>Outils scientifiques et informatiques</strong></h3>
+                    <ul>
+                        <li>MEF++.</li>
+                        <li>Matlab.</li>
+                        <li>NumPy/Pandas/Matplotlib.</li>
+                        <li>Visual Studio Code.</li>
+                        <li>ParaView/Gmsh/VTK</li>
+                        <li>PETSc/MPI/Eigen/Solveurs de Krylov</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="projets">
+            <h2>3. Mes projets</h2>
+            <div>
+                <div>
+                    <h3>Projet 1 : Simulation numérique par la méthode des éléments finis</h3>
+                    <p><strong>Domaine</strong> : Mathématiques appliquées et calcul scientifique</p>
+                    <p>Étude et mise en œuvre de méthodes numériques pour la résolution de problèmes de mécanique
+                        des solides.
+                    </p>
+                    <p>Ce travail porte notamment sur les méthodes de contact mécanique, les formulations de Nitsche et
+                        les simulations numériques à l'aide de MEF++.
+                    </p>
+                    <p><strong>Technologies</strong> : C++, MEF++, Matlab,LaTeX et outils de calcul scientifique.</p>
+                </div>
+
+
+                <div>
+                    <h3>Projet 2 : Automatisation de la gestion des stocks</h3>
+                    <p><strong>Domaine</strong> : Développement informatique et automatisation</p>
+                    <p>Conception d'un système d'automatisation destiné à faciliter la gestion des stocks
+                        à partir de documents numériques.
+                    </p>
+                    <p>Le projet vise à extraire automatiquement les informations contenues dans des fichiers,
+                        identifier les produits et mettre à jour les quantités correspondantes dans un système
+                        de gestion intégré.
+                    </p>
+                    <p><strong>Technologies</strong> : Python, Odoo et automatisation informatique.</p>
+                </div>
+
+                <div>
+                    <h3>Projet 3 : Détection prédictive des pannes industrielles</h3>
+                    <p><strong>Domaine</strong> : Intelligence artificielle et Machine Learning</p>
+                    <p>Développement d'un modèle de Machine Learning destiné à détecter les risques
+                        de panne des équipements industriels à partir de données de fonctionnement.
+                    </p>
+                    <p>Le projet consiste à analyser différentes variables telles que la température,
+                        les vibrations, la pression et les heures de fonctionnement afin d'identifier
+                        les situations susceptibles de conduire à une panne.
+                    </p>
+                    <p><strong>Technologies</strong> : Python, Pandas, NumPy, Matplotlib et Scikit-learn.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="experiences">
+            <h2>4. Mes expériences professionnelles</h2>
+            <h3>Développeur informatique</h3>
+            <h4>Beyond Software — Depuis décembre 2026</h4>
+            <p>Participation au développement de solutions informatiques et à la réalisation de
+                projets logiciels.
+            </p>
+            <ul>
+                <li>Conception et développement d'applications informatiques.</li>
+                <li>Participation au développement Front-end et Back-end.</li>
+                <li>Utilisation des technologies et outils modernes de développement.</li>
+                <li>Contribution à la conception et à l'amélioration de solutions numériques.</li>
+            </ul>
+
+
+
+
+            <h3>Chargé de travaux dirigés (TD) en mathématiques</h3>
+            <h4>Université Amadou-Mahtar-Mbow (UAM) — Depuis décembre 2026</h4>
+            <p>Participation aux activités pédagogiques du département de mathématiques.</p>
+            <ul>
+                <li>Préparation et animation de séances de travaux dirigés.</li>
+                <li>Accompagnement des étudiants dans la compréhension des concepts mathématiques.</li>
+                <li>Élaboration et correction d'exercices.</li>
+                <li>Participation à l'encadrement pédagogique des étudiants.</li>
+            </ul>
+            <h3>Auxiliaire d'enseignement et de recherche</h3>
+            <h4>Université Laval — Québec, Canada</h4>
+            <p>Participation aux activités pédagogiques et scientifiques au sein de l'université.</p>
+            <ul>
+                <li>Encadrement de travaux pratiques en informatique et en programmation C++.</li>
+                <li>Accompagnement des étudiants dans la résolution de problèmes.</li>
+                <li>Participation aux activités de recherche en mathématiques appliquées.</li>
+            </ul>
+            <h3>Recherche scientifique</h3>
+            <h4>Groupe interdisciplinaire de recherche en éléments finis (GIREF)</h4>
+            <p>Travaux de recherche en analyse numérique et en mécanique des solides.</p>
+            <ul>
+                <li>Étude des méthodes des éléments finis.</li>
+                <li>Analyse des formulations numériques de contact mécanique.</li>
+                <li>Étude et développement de méthodes basées sur la formulation de Nitsche.</li>
+                <li>Réalisation de simulations numériques.</li>
+            </ul>
+
+        </section>
+
+
+        <section id="apropos">
+            <h2 id="h2ap">5. À propos de moi</h2>
+            <p>Je suis mathématicien de formation, spécialisé dans les mathématiques appliquées et
+                l'analyse numérique.</p>
+            <p>Mon parcours universitaire m'a permis de développer une solide capacité d'analyse,
+                de raisonnement scientifique et de résolution de problèmes complexes.</p>
+            <p>Au cours de mon parcours, j'ai travaillé sur des problématiques liées à la mécanique
+                des solides, aux méthodes des éléments finis et à la simulation numérique.</p>
+            <p>Aujourd'hui, je développe également mes compétences dans les domaines de l'intelligence
+                artificielle, du Machine Learning et du développement informatique.</p>
+            <p>Je suis particulièrement intéressé par les projets qui associent les mathématiques,
+                l'informatique et les technologies modernes pour concevoir des solutions innovantes.</p>
+            <p><strong> Ma vision</strong> : continuer à apprendre, à développer mes compétences et à participer à des
+                projets technologiques ayant un impact concret.</p>
+
+        </section>
+
+
+
+        <section id="contact">
+            <h2>6. Me contacter</h2>
+            <p>Vous souhaitez échanger sur un projet, une collaboration scientifique, une opportunité
+                professionnelle ou simplement discuter autour des mathématiques et des nouvelles
+                technologies ?
+            </p>
+            <p>Je serais ravi d'échanger avec vous.</p>
+            <ul>
+                <li><a>Email : fallndiogoubii@gmail.com</a></li>
+                <li><a target="_blank" href="linkedin.com/in/ndiogou-fall-630261206">Linkedin</a></li>
+                <li><a target="_blank" href="https://github.com/fallndiogou">GitHub</a></li>
+                <li><a target="_blank"
+                        href="https://www.google.com/maps/place/Dakar/@14.7111038,-17.5070245,13z/data=!3m1!4b1!4m6!3m5!1s0xec172f5b3c5bb71:0xb17c17d92d5db21f!8m2!3d14.6832664!4d-17.4444741!16zL20vMGMxeG0?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D">Localisation</a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <h2>Laisse moi un message :</h2>
+        <textarea rows="5" cols="50" laceholder="Mon super textarea">
+           </textarea>
+        <br />
+        <br />
+        <div class="Bouton" id="Bouton-1">Envoyer</div>
+        <div class="Bouton" id="Bouton-2">Annuler</div>
+
+        <br />
+        <br />
+        <span>N'hésitez pas à me contacter. Je serai heureux de donner suite à votre message.</span>
+
+    </footer>
+</body>
+
+</html>
